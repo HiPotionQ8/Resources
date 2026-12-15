@@ -2692,7 +2692,7 @@ return {
     [2786] = {id=2786,en="Cheer: Blazing Wyrm",ja="チャチャルンの応援：灼熱のウィルム",category="Active Effects"},
     [2787] = {id=2787,en="Cheer: Pequetender",ja="チャチャルンの応援：チビテンダー",category="Active Effects"},
     [2788] = {id=2788,en="Cheer: Sabotender",ja="チャチャルンの応援：サボテンダー",category="Active Effects"},
-    [2789] = {id=2789,en="Cheer: Jumbotender",category="Active Effects"},
+    [2789] = {id=2789,en="Cheer: Jumbotender",ja="チャチャルンの応援：ジャボテンダー",category="Active Effects"},
     [2790] = {id=2790,en="sheet of conflict tunes",ja="オーケストリオン譜：ボスバトル",category="Permanent Key Items"},
     [2791] = {id=2791,en="sheet of Promathia tunes",ja="オーケストリオン譜：プロマシアの呪縛",category="Permanent Key Items"},
     [2792] = {id=2792,en="sheet of Adoulinian tunes",ja="オーケストリオン譜：アドゥリンの魔境",category="Permanent Key Items"},
